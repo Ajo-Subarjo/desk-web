@@ -115,31 +115,32 @@ ul {
 }
 
 #top-drawer {
-    bottom: 70px;
+    bottom: 95px;
     left: 30px;
     width: 410px;
     transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
 }
 
 #top-drawer:hover {
-    transform: translateY(-180px);
+    transform: translateY(-150px);
 }
 
 #bottom-drawer {
-    top: 185px;
+    top: 230px;
     left: 35px;
     width: 410px;
     transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
 }
 
 #bottom-drawer:hover {
-    transform: translateY(180px);
+    transform: translateY(120px);
 }
 
 
 #left-drawer {
     right:255px;
     width: 190px;
+    height: 290px;
     top: 25px;
     transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
 }
@@ -150,6 +151,7 @@ ul {
 
 #right-drawer {
     left:320px;
+    height: 290px;
     width: 190px;
     top: 25px;
     transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
